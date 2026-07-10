@@ -1,0 +1,10 @@
+azure_openai:
+  endpoint: "https://<your-resource>.openai.azure.com"
+  api_key: "<set-via-env-AZURE_OPENAI_API_KEY>"
+  chat_deployment: "gpt-4o"
+  embedding_deployment: "text-embedding-3-large"
+vector_store:
+  backend: faiss          # faiss | databricks_vector_search
+governance:
+  audit_log_path: copilot_audit.jsonl
+  pii_masking: true
